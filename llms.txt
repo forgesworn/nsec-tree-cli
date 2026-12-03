@@ -2,6 +2,8 @@
 
 > Nostr users are stuck with one key per identity. Separating contexts (personal, work, anonymous) means managing unrelated keys with no structured recovery and no way to prove they're connected. nsec-tree-cli is an offline-first CLI that derives unlimited unlinkable Nostr identities from a single root secret, with optional cryptographic ownership proofs and human-friendly Shamir backup.
 
+Needs: Node.js 22+. No network (fully offline), no money, no account; it creates a root secret and derives Nostr keys from it.
+
 nsec-tree-cli is for Nostr developers and power users who need compartmentalised identity without key sprawl. It works entirely offline — no DNS, no TLS, no relay connections — making it suitable for air-gapped key management. The CLI teaches its own model as you use it, with rich formatted output and built-in explain commands.
 
 ## ForgeSworn ecosystem
