@@ -1,3 +1,11 @@
+## 2.0.2 (2026-12-13)
+
+### Bug Fixes
+
+- require matching thresholds for recovered word shares
+
+
+
 # [1.1.0](https://github.com/forgesworn/nsec-tree-cli/compare/v1.0.2...v1.1.0) (2026-03-19)
 
 ## 2.0.1 (2026-07-22)
