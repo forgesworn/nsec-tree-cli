@@ -1138,7 +1138,7 @@ async function handleShamir(parsed, io, libraries, options, fmt) {
     if (!threshold) {
       throw new CliUsageError('No valid shares were provided')
     }
-    const entropy = libraries.shamirWords.reconstructSecret(sharesData, threshold)
+    const entropy = libraries.shamirWords.reconstructSecretStrict(sharesData, threshold)
     try {
       const mnemonic = libraries.bip39.entropyToMnemonic(entropy, libraries.bip39English.wordlist)
       const outFile = getOption(parsed, 'out')
